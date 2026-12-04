@@ -5,7 +5,8 @@
     "rootDir": "./src",
     "outDir": "./public",
     "module": "ESNext",
-    "types": ["jest"]
+    "types": ["jest"],
+    "target": "es2020"
   },
   "include": ["src"],
 }
