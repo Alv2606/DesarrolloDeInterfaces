@@ -1,4 +1,4 @@
-import { Movie } from "../classes/Movie"
+import { Movie } from "./Movie"
 import { Director } from "../models/Director";
 
 export class HorrorMovie extends Movie {
